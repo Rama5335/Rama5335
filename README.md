@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Rama Hasanatu! 👋
 
-<!--
-**Rama5335/Rama5335** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student
 
-Here are some ideas to get you started:
+💻 Passionate about Software Development and Web Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy developing applications, solving programming challenges, and exploring new technologies.
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Engineering Student
+- 🌐 Interested in Full-Stack Web Development
+- 🤖 Exploring Artificial Intelligence and Local LLMs
+- 🐍 Working with Python and C++
+- 🌱 Always learning and improving my technical skills
+
+## 🛠️ Technologies & Tools
+
+**Languages**
+- Python
+- C++
+- JavaScript
+- TypeScript
+- HTML5 & CSS3
+
+**Frameworks & Technologies**
+- React
+- FastAPI
+- Tailwind CSS
+- Microsoft SQL Server
+- SQLite
+
+**Tools**
+- Git & GitHub
+- Docker
+- Ollama
+- Visual Studio Code
+
+## 🚀 Featured Projects
+
+**AI Data Anonymization Platform**
+
+A platform that detects sensitive database information and safely anonymizes data using local AI models.
+
+**Otopark Management System**
+
+A C++ parking management application demonstrating object-oriented programming concepts.
+
+**DFS File Directory Traversal**
+
+A Python project implementing Depth-First Search to explore file directory structures.
+
+## 🎯 Goals
+
+- Improve my software development skills.
+- Build practical and innovative applications.
+- Explore Artificial Intelligence.
+- Contribute to interesting projects.
+
+---
+
+⭐ Always learning, always building!
