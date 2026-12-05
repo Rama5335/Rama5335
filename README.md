@@ -1,62 +1,65 @@
-# Hi, I'm Rama Hasanatu! 👋
 
-🎓 Computer Engineering Student
+<div align="center">
 
-💻 Passionate about Software Development and Web Technologies.
+# 🌸 Hi, I'm Rama Hasanatu! 🌸
 
-I enjoy developing applications, solving programming challenges, and exploring new technologies.
+### 🎓 Computer Engineering Student
 
-## 👩‍💻 About Me
+💗 Passionate about Software Development, Web Development & AI
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=120&section=header" width="100%"/>
+
+</div>
+
+## 🎀 About Me
 
 - 🎓 Computer Engineering Student
-- 🌐 Interested in Full-Stack Web Development
+- 💻 Interested in Full-Stack Development
 - 🤖 Exploring Artificial Intelligence and Local LLMs
-- 🐍 Working with Python and C++
-- 🌱 Always learning and improving my technical skills
+- 🌱 Always learning and improving my skills
+- ✨ Building practical software projects
 
-## 🛠️ Technologies & Tools
+## 💻 Tech Stack
 
-**Languages**
-- Python
-- C++
-- JavaScript
-- TypeScript
-- HTML5 & CSS3
+<div align="center">
 
-**Frameworks & Technologies**
-- React
-- FastAPI
-- Tailwind CSS
-- Microsoft SQL Server
-- SQLite
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css,react,tailwind,fastapi,git,github,docker,vscode&theme=light" />
 
-**Tools**
-- Git & GitHub
-- Docker
-- Ollama
-- Visual Studio Code
+</div>
 
-## 🚀 Featured Projects
+## 🌷 Featured Projects
 
-**AI Data Anonymization Platform**
+### 💗 AI Data Anonymization Platform
+A platform that detects sensitive information in databases and safely anonymizes data using local AI models.
 
-A platform that detects sensitive database information and safely anonymizes data using local AI models.
+**Tech:** React · TypeScript · Python · FastAPI · SQL Server · Ollama
 
-**Otopark Management System**
-
+### 🌸 Otopark Management System
 A C++ parking management application demonstrating object-oriented programming concepts.
 
-**DFS File Directory Traversal**
+**Tech:** C++
 
+### 🎀 DFS File Directory Traversal
 A Python project implementing Depth-First Search to explore file directory structures.
 
-## 🎯 Goals
+**Tech:** Python
 
-- Improve my software development skills.
-- Build practical and innovative applications.
-- Explore Artificial Intelligence.
-- Contribute to interesting projects.
+## 📊 GitHub Statistics
 
----
+<div align="center">
 
-⭐ Always learning, always building!
+<img src="https://github-readme-stats.vercel.app/api?username=Rama5335&show_icons=true&theme=rose_pine&hide_border=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rama5335&layout=compact&theme=rose_pine&hide_border=true" width="48%"/>
+
+</div>
+
+## 💌 Let's Connect
+
+<div align="center">
+
+✨ Always learning, always growing ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=100&section=footer" width="100%"/>
+
+</div>
