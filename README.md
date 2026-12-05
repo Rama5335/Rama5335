@@ -1,111 +1,94 @@
- <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,100:D8B4E2&height=180&section=header&text=Welcome%20to%20my%20GitHub&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
-
 # 🌸 Rama Hasanatu
 
-### Computer Engineering Student | Aspiring Software Developer
-
-*Turning ideas into code and learning something new every day.* 💗
-
-[![GitHub](https://img.shields.io/badge/GitHub-Rama5335-DB7093?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rama5335)
-
-</div>
+🎓 Computer Engineering Student  
+💻 Aspiring Full-Stack Developer  
+🎨 Interested in Web Development & UI Design  
+📍 Türkiye
 
 ---
 
-## 🎀 About Me
+## 🚀 About Me
 
-- 🎓 Computer Engineering Student
-- 💻 Interested in Full-Stack Web Development
-- 🤖 Exploring Artificial Intelligence and Local LLMs
-- 🐍 Working with Python and C++
-- 🌱 Always learning and improving my skills
-- ✨ Passionate about building practical software solutions
+💻 Passionate about software engineering and modern web technologies
 
----
+🌐 Building responsive and user-friendly web applications
 
-## 💻 Technologies & Tools
+🧠 Interested in Artificial Intelligence and database systems
 
-<div align="center">
+🛠️ Working with React, TypeScript, Python, and FastAPI
 
-### Languages
+📚 Continuously learning and improving my programming skills
 
-![Python](https://img.shields.io/badge/Python-E8A0BF?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-C9A0DC?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F4A7BB?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-D8A7D8?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-EC9BB5?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-C9A0DC?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-E8A0BF?style=for-the-badge&logo=react&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-D8A7D8?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Backend & Tools
-
-![FastAPI](https://img.shields.io/badge/FastAPI-C9A0DC?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-E8A0BF?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-EC9BB5?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-C9A0DC?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-E8A0BF?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-D8A7D8?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
+🤝 Enjoy collaborating, solving problems, and building useful projects
 
 ---
 
-## 🌷 Featured Projects
+## 🛠️ Tech Stack
 
-### 💗 AI Data Anonymization Platform
+**Frontend**
 
-An AI-powered platform that detects sensitive information in databases and safely anonymizes data using local AI models.
+![HTML5](https://img.shields.io/badge/HTML5-FFC0CB?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-F8BBD0?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD6E7?style=for-the-badge&logo=javascript&logoColor=323330)
+![TypeScript](https://img.shields.io/badge/TypeScript-F8BBD0?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-FFC0CB?style=for-the-badge&logo=react&logoColor=149ECA)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-F8BBD0?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
 
-**Tech Stack:** React · TypeScript · Python · FastAPI · SQL Server · Ollama
+**Backend**
 
-[🔗 View Project](https://github.com/Rama5335/AI-Data-Anonymization-Platform-)
+![Python](https://img.shields.io/badge/Python-FFC0CB?style=for-the-badge&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-F8BBD0?style=for-the-badge&logo=fastapi&logoColor=009688)
+![C++](https://img.shields.io/badge/C++-FFC0CB?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 
-### 🚗 Otopark Management System
+**Database**
 
-A C++ parking management application demonstrating object-oriented programming concepts, including inheritance, encapsulation, and polymorphism.
+![SQL Server](https://img.shields.io/badge/SQL_Server-F8BBD0?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927)
+![SQL](https://img.shields.io/badge/SQL-FFC0CB?style=for-the-badge&logo=databricks&logoColor=663399)
 
-**Technology:** C++
+**Tools**
 
-### 🌸 DFS File Directory Traversal
+![Git](https://img.shields.io/badge/Git-F8BBD0?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-FFC0CB?style=for-the-badge&logo=github&logoColor=181717)
+![Docker](https://img.shields.io/badge/Docker-F8BBD0?style=for-the-badge&logo=docker&logoColor=2496ED)
+![VS Code](https://img.shields.io/badge/VS_Code-FFC0CB?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Ollama](https://img.shields.io/badge/Ollama-F8BBD0?style=for-the-badge&logo=ollama&logoColor=000000)
 
-A Python project that explores file directory structures using the Depth-First Search (DFS) algorithm.
+---
 
-**Technology:** Python
+## 📌 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| 🔐 [AI Data Anonymization Platform](https://github.com/Rama5335/AI-Data-Anonymization-Platform-) | A platform for detecting sensitive database information and safely anonymizing it with approval and backup controls | React, TypeScript, FastAPI, MSSQL, Ollama |
+| 🚗 Otopark Management System | A C++ parking management application using object-oriented programming concepts | C++ |
+| 📂 DFS File Directory Traversal | A Python project that explores directory structures using Depth-First Search | Python |
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rama5335&show_icons=true&hide_border=true&bg_color=FFF5F8&title_color=DB7093&icon_color=E8A0BF&text_color=8A5870)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Rama5335&theme=rose&hide_border=true&background=FFF5F8&ring=DB7093&fire=E8A0BF&currStreakLabel=DB7093&sideLabels=DB7093&dates=C9A0DC)
 
-</div>
+---
+
+## 🌱 Currently Learning
+
+- Advanced Web Development
+- Backend Development with FastAPI
+- Database Design & Management
+- Artificial Intelligence Integration
+- Software Architecture
 
 ---
 
-## 🎯 My Goals
+## 🤝 Connect With Me
 
-- 🌱 Continuously improve my programming skills.
-- 💻 Build useful and innovative applications.
-- 🤖 Explore Artificial Intelligence and software development.
-- 🚀 Work on challenging projects.
-- 🌍 Contribute to the developer community.
+[![GitHub](https://img.shields.io/badge/GitHub-Rama5335-FFC0CB?style=for-the-badge&logo=github&logoColor=181717)](https://github.com/Rama5335)
 
 ---
 
-<div align="center">
-
-### 💌 Thanks for visiting my profile!
-
-*🌸 Always learning, always growing, always creating. 🌸*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8B4E2,100:FFB6C1&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <i>🌸 Turning ideas into code, one project at a time. 💗</i>
+</p>
